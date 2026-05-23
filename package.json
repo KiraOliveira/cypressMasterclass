@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/KiraOliveira/cypressMasterclass#readme",
   "dependencies": {
-    "cypress": "^14.5.4"
+    "cypress": "^15.15.0"
   }
 }
